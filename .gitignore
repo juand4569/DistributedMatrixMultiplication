@@ -9,6 +9,14 @@
 
 /.idea
 
+venv/
+
+target/
+
+__pycache__/
+
+DistributedMatrixMultiplication.iml
+
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
